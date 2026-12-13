@@ -1,6 +1,15 @@
-# 遠征助手 3.27.0 · Edge
+# 遠征助手 3.28.0 · Edge
 
-[下載手動版 ZIP](https://github.com/oSamSG/expedition-assistant-releases/raw/refs/heads/main/Expedition-3.27.0.zip) · [核對 SHA256](SHA256SUMS) · [簽署版 CRX](Expedition-3.27.0.crx)
+[下載手動版 ZIP](https://github.com/oSamSG/expedition-assistant-releases/raw/refs/heads/main/Expedition-3.28.0.zip) · [核對 SHA256](SHA256SUMS) · [簽署版 CRX](Expedition-3.28.0.crx)
+
+**[下載四頁圖解說明書](Expedition-3.28.0-Guide.pdf)** · [技能庫資料](skills.json)
+
+## 3.28 新增技能管理
+
+停止腳本後展開「技能管理」。先複製預設六招，依職業命名，拖曳列或用 ↑ 排序。啟用 1–6 招學習技能，可選持續升級、學一次、指定等級，另可直接放逐。自訂配置由助手逐張選擇。執行前請關閉遊戲內自動選技。
+
+配置自動存於本機，切換職業時請手動選取對應配置。可用匯入、匯出轉移單組配置。匯出會包含配置名稱，請勿在名稱內填入個人資料。技能庫會在開啟助手且距上次成功同步滿一天時，從 GitHub 檢查新名稱，也可以按「更新技能庫」立即更新。GitHub 會收到正常下載請求，助手不會送出個人配置。同步名稱不會更新程式。
+
 
 ## 初次使用
 
